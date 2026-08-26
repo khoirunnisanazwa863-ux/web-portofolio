@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Zhao Yufan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #7ba4f0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #7574a7;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 1.2rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #90a6bb;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            background-color: #ffffff;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            color: #070808;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.2rem;
+            color: #3498db;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .hero-img {
+            flex-shrink: 0;
+        }
+
+        .hero-img img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #3498db;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #87abcf;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            padding-bottom: 0.3rem;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .portfolio-card {
+            background: #f7f6fa;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .portfolio-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .portfolio-card .card-info {
+            padding: 1.2rem;
+        }
+
+        .portfolio-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #1c4166;
+        }
+
+        .portfolio-card p {
+            font-size: 0.9rem;
+            color: #130b0b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #54718f;
+            color: #f2f1f5;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Zhao Yufan</div>
+            <ul>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#karya">Karya</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <section id="tentang" class="hero">
+            <div class="hero-text">
+                <h1>Siapakah Zhao Yufan?</h1>
+                <div class="subtitle">James (제임스) atau Zhao Yufan (赵雨凡) adalah penyanyi, penulis lagu, dan koreografer asal Hong Kong yang kini bernaung di bawah BigHit Music. Idol kelahiran 14 Oktober 2005 ini dikenal punya bakat luar biasa dalam menciptakan lagu dan menari.</div>
+                <p>
+                    James CORTIS telah terikat kontrak dengan BigHit Music sejak 2021. Saat itu, ia disiapkan untuk proyek debut bernama Trainee A. Namun, karena beberapa dinamika yang terjadi di grup pre-debut tersebut, Trainee A dibubarkan sebelum sempat debut pada 2022.
+
+Keluar dari Trainee A, James masih bertahan bersama BigHit. Sebelum debut bersama CORIT, James terlibat dalam beberapa proyek artis BigHit. Ia pernah menjadi backup dancer dari Jung Kook BTS untuk single "Seven.". Pada Juli 2025, James diperkenalkan sebagai member CORTIS. Ia resmi debut dengan single "What You Want" pada 18 Agustus lalu.
+            </div>
+            <div class="hero-img">
+                <img src="https://cdn.phototourl.com/free/2026-08-17-3be35bf3-df8f-4dd0-8fd0-0b91db1c1309.jpg" alt="Foto Profil">
+            </div>
+        </section>
+
+        <section id="karya">
+            <h2 class="section-title">Karya & Galeri</h2>
+            <div class="portfolio-grid">
+                
+                <div class="portfolio-card">
+                    <img src="https://cdn.phototourl.com/free/2026-08-17-d448e2b1-96df-44e7-ba11-4cf8b1877319.jpg" alt="Proyek 1">
+                    <div class="card-info">
+                        <h3>Koreografer</h3>
+                        <p>Ia ikut membuat gerakan tarian terkenal untuk grup lain di bawah naungan HYBE, seperti lagu "Magnetic" milik ILLIT dan "Deja Vu" milik TXT.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <img src="https://cdn.phototourl.com/free/2026-08-17-735257ab-cf54-49d4-be66-b1ad6edaf46c.png" alt="Proyek 2">
+                    <div class="card-info">
+                        <h3>Credit sebagai penulis lagu</h3>
+                        <p>Hom3 (2022), Ain't No Privacy - Trainee A (2022), Magnetic - ILLIT (2024), Deja Vu - TXT (2024), Miracle - TXT (2024) </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <img src="https://cdn.phototourl.com/free/2026-08-17-d90c2f4e-cc95-4ecc-be60-b140d20a70e0.png" alt="Proyek 3">
+                    <div class="card-info">
+                        <h3>Aplikasi Mobile UI</h3>
+                        <p>Penjelasan singkat mengenai proyek atau gambar karya ketiga yang ditampilkan.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 [Nazwa Khoirunnisa]. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
